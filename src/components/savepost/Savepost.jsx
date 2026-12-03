@@ -20,6 +20,7 @@ const Savepost = ({ post, getsavedata, index = 0 }) => {
 
   const likeStatus = user ? likes.includes(user._id) : false;
   const saveStatus = user ? saves.includes(post._id) : true; // default true since this is the saved-posts page
+  void saveStatus;
 
   useEffect(() => {
     setLikes(post.likes || []);
