@@ -57,10 +57,6 @@ const Login = () => {
                 <button type="submit" className='loginButton' aria-label="Login">Login</button>
             </form>
 
-            <button className='loginRegisterButton'>
-                <Link to="/register" style={{ textDecoration: "none", color: "inherit" }} aria-label="Register">Register</Link>
-            </button>
-
             {error && <span role="alert" style={{ color: "red" }}>Invalid Credentials. Try Again</span>}
         </div>
     );

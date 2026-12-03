@@ -57,9 +57,6 @@ const Register = () => {
                 />
                 <button type='submit' className='registerButton'>Register</button>
             </form>
-            <button className='registerLoginButton'>
-                <Link to="/login" style={{ textDecoration: "none", color: "inherit" }}>Login</Link>
-            </button>
             {error && <span role="alert" style={{ color: "red", marginTop: "10px" }}>Something went wrong</span>}
         </div>
     )
